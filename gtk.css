@@ -1,0 +1,211 @@
+/* PANEL */
+@define-color panel-accent-color #a7bbd8;
+@define-color panel-fg-color alpha(#e3e9f3, 0.8);
+@define-color panel-bg-color #090e15;
+
+@define-color panel-active-color alpha(@panel-accent-color, 0.25);
+@define-color panel-hover-color alpha(#000000, 0.3);
+
+#XfcePanelWindow {
+	border: 2px;
+	border-radius: 8px;
+	border-color: @panel-accent-color;
+}
+
+.xfce4-panel.background {
+	background-color: alpha(@panel-bg-color, 0.8);
+}
+
+/* Actions Button */
+#actions-button label {
+	color: #ff6685;
+	font-size: 20px;
+	padding: 0 10px;
+}
+
+#actions-button {
+	border-style: none;
+	background-color: transparent;
+	box-shadow: none;
+        margin: 8px 0;
+        border-radius: 5px;
+        transition: background-color 200ms ease-in-out;
+}
+
+#actions-button:hover {
+	background-color: @panel-hover-color;
+}
+
+#actions-button:checked {
+	background-color: alpha(#ff6685, 0.25);
+	border-radius: 5px;
+        transition: background-color 200ms ease-in-out;
+}
+
+/* Clock */
+#clock-button label {
+	color: @panel-fg-color;
+}
+
+#clock-button {
+	background-color: transparent;
+	border-style: none;
+	box-shadow: none;
+	margin: 8px 0;
+	border-radius: 5px;
+	transition: background-color 200ms ease-in-out;
+}
+
+#clock-button:hover {
+        background-color: @panel-hover-color;
+}
+
+
+#clock-button:checked {
+	background-color: @panel-active-color;
+	transition: background-color 200ms ease-in-out;
+}
+
+/* GenMon Plugins */
+.genmon_plugin {
+        margin: 8px 0;
+}
+
+.genmon_plugin label {
+	color: @panel-fg-color;
+}
+
+.genmon_plugin button {
+	background-color: transparent;
+	box-shadow: none;
+	border-style: none;
+	border-radius: 5px;
+        padding: 0 6px;
+	transition: background-color 200ms ease-in-out;
+}
+
+.genmon_plugin button:hover {
+        background-color: @panel-hover-color;
+}
+
+.genmon_plugin button:active {
+	background-color: @panel-active-color;
+	border-radius: 5px;
+	transition: background-color 200ms ease-in-out;
+}
+
+/* Status Tray Plugin */
+#systray-2 button {
+	background-color: transparent;
+	border-style: none;
+	box-shadow: none;
+	border-radius: 5px;
+        margin: 6px 6px;
+	transition: background-color 200ms ease-in-out;
+}
+
+#sn-button:hover {
+        background-color: @panel-hover-color;
+}
+
+#sn-button:active{
+	background-color: @panel-active-color;
+	transition: background-color 200ms ease-in-out;
+}
+
+/* Workspace Switcher */
+#pager-19 .horizontal {
+        padding: 0 6px;
+}
+
+#pager-19 button {
+	font-size: 0px;
+	min-width: 8px;
+	min-height: 8px;
+	margin: 15px 3px;
+	border-radius: 50px;
+	background-color: alpha(@panel-accent-color, 0.4);
+	box-shadow: none;
+        transition: background-color 200ms ease-in-out;
+}
+
+#pager-19 button:hover {
+	background-color: alpha(@panel-accent-color, 0.7);
+        transition: background-color 200ms ease-in-out;
+}
+
+#pager-19 button:checked {
+	background-color: @panel-accent-color;
+        transition: background-color 200ms ease-in-out;
+}
+
+/* Clipman Plugin */
+#xfce4-clipman-plugin-5 button image {
+        color: @panel-accent-color;
+	-gtk-icon-transform: scale(0.75);
+}
+
+#xfce4-clipman-plugin-5 button {
+	background-color: transparent;
+	border-style: none;
+	margin: 8px 0;
+	border-radius: 5px;
+	box-shadow: none;
+        transition: background-color 200ms ease-in-out;
+}
+
+#xfce4-clipman-plugin-5 button:hover {
+        background-color: @panel-hover-color;
+}
+
+#xfce4-clipman-plugin-5 button:checked {
+	background-color: @panel-active-color;
+        transition: background-color 200ms ease-in-out;
+}
+
+/* XApp Status Plugin */
+#xapp-status-plugin-6 button {
+	background-color: transparent;
+	border-style: none;
+	box-shadow: none;
+	margin: 8px 0;
+	border-radius: 5px;
+        transition: background-color 200ms ease-in-out;
+}
+
+#xapp-status-plugin-6 button image {
+        color: @panel-accent-color;
+}
+
+#xapp-status-plugin-6 button:hover {
+        background-color: @panel-hover-color;
+}
+
+#xapp-status-plugin-6 button:checked,
+#xapp-status-plugin-6 button:active {
+	background-color: @panel-active-color;
+        transition: background-color 200ms ease-in-out;
+}
+
+/* PulseAudio Plugin */
+#pulseaudio-button {
+	background-color: transparent;
+	border-style: none;
+	box-shadow: none;
+	margin: 8px 0;
+	border-radius: 5px;
+        transition: background-color 200ms ease-in-out;
+}
+
+#pulseaudio-button .horizontal image {
+        color: @panel-accent-color;
+}
+
+#pulseaudio-button:hover {
+	background-color: @panel-hover-color;
+}
+
+#pulseaudio-button:checked {
+	background-color: @panel-active-color;
+        transition: background-color 200ms ease-in-out;
+}
