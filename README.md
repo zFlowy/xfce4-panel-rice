@@ -115,10 +115,13 @@ So the commands would be:
   - Custom title: 󰤄
 > [!TIP]
 > In `Custom title` you can paste any symbol from the Nerd Fonts [Cheat Sheet](https://www.nerdfonts.com/cheat-sheet) website.
+
 ## Theming the panel 🎨
 
 - Copy the contents of the provided `gtk.css` file and paste it into yours at `~/.config/gtk-3.0/gtk.css` (if you already had a style for the panel you can back it up and replace it).
 - From there you can tweak any style or value you want to change.
+> [!IMPORTANT]
+> You need to replace the widget IDs in the `gtk.css` with your respective IDs. To know the widgets IDs go to Panel Preferences > Items and hover a widget. The hover tooltip will appear with the corresponding widget ID (`internal name`).
 
 > [!IMPORTANT]
 > If you plan to use the colors script you'll need to keep the defined colors variables in the `gtk.css`, so the script can read and replace those variables.
