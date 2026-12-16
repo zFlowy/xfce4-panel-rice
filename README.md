@@ -138,6 +138,8 @@ The script in [Wal-Color](Wal-Color) is written in Python, it uses a bash script
 - `xprop` (`x11-utils`)
 - `gtk.css` with already defined color variables that the panel can use.
 - `notify-send` (`libnotify-bin`, optional for the script toggle notification)
+> [!TIP]
+> Quick installation: `sudo apt install python3-pil x11-utils libnotify-bin`
 
 **Usage:**
 
