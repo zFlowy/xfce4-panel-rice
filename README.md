@@ -1,9 +1,9 @@
 <h1 align="center">XFCE4-PANEL RICE</h1>
 
-<p align="center">A clean, minimal aesthetic and customizable top-bar/panel.</p>
+<p align="center">A clean, minimal aesthetic and customizable top-bar/panel rice.</p>
 
-<p><img width="1280" height="1024" alt="preview" title="preview" src="https://github.com/user-attachments/assets/95f61bc2-0bfc-432d-a7a3-b5fd54b7edab" /><p/>
-<p><img width="1280" height="360" alt="collage" title="collage" src="https://github.com/user-attachments/assets/863e574b-0afc-4d01-bfe4-25bba0253487" /><p/>
+<p align="center"><img width="1280" height="1024" alt="preview" title="preview" src="https://github.com/user-attachments/assets/95f61bc2-0bfc-432d-a7a3-b5fd54b7edab" /><p/>
+<p align="center"><img width="1280" height="360" alt="collage" title="collage" src="https://github.com/user-attachments/assets/863e574b-0afc-4d01-bfe4-25bba0253487" /><p/>
 
 *It also includes a script that dynamically changes the panel colors depending on your wallpaper.*
 
